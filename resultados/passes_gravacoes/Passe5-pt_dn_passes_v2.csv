@@ -1,0 +1,8 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,tipo,resultado,confianca,regra,frame_passe,frame_rececao
+4.4,5.4,1.0,14,0,6,0,4.1,1,pé,certo,alta,receção observada,132,162
+6.03,7.96,1.93,6,0,313,0,5.3,2,pé,certo,alta,receção observada,181,239
+8.36,8.93,0.57,313,0,6,0,4.3,1,pé,certo,alta,receção observada,251,268
+9.53,10.36,0.83,6,0,302,0,3.9,2,pé,certo,alta,receção observada,286,311
+13.06,14.36,1.3,302,0,573,0,4.1,1,pé,certo,alta,receção observada,392,431
+15.99,18.02,2.03,573,0,566,0,9.7,0,pé,certo,alta,receção observada,480,541
+18.39,19.89,1.5,566,0,649,0,5.2,0,pé,certo,alta,receção observada,552,597

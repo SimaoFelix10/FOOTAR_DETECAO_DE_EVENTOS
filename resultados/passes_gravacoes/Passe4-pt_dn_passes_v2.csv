@@ -1,0 +1,6 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,tipo,resultado,confianca,regra,frame_passe,frame_rececao
+1.13,5.19,4.06,3,1,332.0,1.0,1.1,0,pé,falhado,baixa,bola perdida 4.1 s: equipa mais próxima ao reaparecer,34,156.0
+5.95,6.09,0.13,332,1,393.0,1.0,4.7,1,pé,certo,alta,receção observada,179,183.0
+6.19,6.35,0.17,393,1,332.0,1.0,4.4,0,pé,certo,alta,receção observada,186,191.0
+6.85,7.08,0.23,332,1,392.0,1.0,5.3,1,pé,certo,alta,receção observada,206,213.0
+7.42,,,392,1,,,,0,pé,falhado,baixa,equipa mais próxima quando a bola reaparece,223,

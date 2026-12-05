@@ -1,0 +1,3 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,resultado,confianca,regra,frame_passe,frame_rececao
+0.33,0.4,0.07,10,0,8,0,4.4,0,certo,alta,receção observada,10,12
+0.97,1.16,0.2,8,0,10,0,4.6,1,certo,alta,receção observada,29,35

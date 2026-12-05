@@ -1,0 +1,10 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,resultado,confianca,regra,frame_passe,frame_rececao
+4.4,5.4,1.0,14,0,6.0,1.0,4.1,1,falhado,alta,receção observada,132,162.0
+5.96,6.03,0.07,6,1,5.0,1.0,0.8,0,certo,alta,receção observada,179,181.0
+6.4,7.96,1.57,5,1,342.0,0.0,5.8,0,falhado,alta,receção observada,192,239.0
+8.36,8.93,0.57,342,0,6.0,1.0,4.3,1,falhado,alta,receção observada,251,268.0
+9.53,9.56,0.03,6,1,5.0,1.0,1.5,0,certo,alta,receção observada,286,287.0
+9.63,10.36,0.73,5,1,330.0,0.0,3.2,0,falhado,alta,receção observada,289,311.0
+13.06,14.39,1.33,330,0,622.0,0.0,4.1,1,certo,alta,receção observada,392,432.0
+15.99,18.02,2.03,622,0,612.0,0.0,9.6,0,certo,alta,receção observada,480,541.0
+18.39,,,612,0,,,,0,indeterminado,-,bola não reaparece e sem direção clara,552,
