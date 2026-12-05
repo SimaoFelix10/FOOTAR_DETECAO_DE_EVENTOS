@@ -1,0 +1,9 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,resultado,confianca,regra,frame_passe,frame_rececao
+3.73,5.73,2.0,13,1,152,0,3.5,2,falhado,alta,receção observada,112,172
+5.9,6.0,0.1,152,0,8,1,2.0,1,disputa,-,mudança de dono em < 0.2 s entre adversários,177,180
+6.16,6.2,0.03,8,1,41,0,0.4,2,disputa,-,mudança de dono em < 0.2 s entre adversários,185,186
+6.26,7.13,0.87,41,0,7,0,1.6,1,certo,alta,receção observada,188,214
+8.06,8.73,0.67,7,0,11,0,3.7,1,certo,alta,receção observada,242,262
+9.73,10.23,0.5,11,0,9,0,3.5,1,certo,alta,receção observada,292,307
+12.43,12.66,0.23,9,0,4,1,10.9,1,falhado,alta,receção observada,373,380
+12.73,14.73,2.0,4,1,375,1,9.9,0,certo,alta,receção observada,382,442

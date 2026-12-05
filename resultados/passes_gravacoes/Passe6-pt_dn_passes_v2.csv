@@ -1,0 +1,20 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,tipo,resultado,confianca,regra,frame_passe,frame_rececao
+0.33,0.9,0.57,14,0,9,1,2.4,1.0,pé,falhado,alta,receção observada,10,27
+1.2,1.23,0.03,9,1,12,0,3.3,1.0,cabeça,falhado,alta,receção observada,36,37
+1.4,1.67,0.27,12,0,11,1,8.9,0.0,pé,falhado,alta,receção observada,42,50
+1.77,2.07,0.3,11,1,12,0,8.7,1.0,cabeça,falhado,alta,receção observada,53,62
+2.37,4.57,2.2,12,0,16,0,5.9,0.0,pé,certo,alta,receção observada,71,137
+4.63,4.67,0.03,16,0,2,0,1.7,1.0,pé,certo,alta,receção observada,139,140
+5.7,6.83,1.13,2,0,133,0,1.9,0.0,pé,certo,alta,receção observada,171,205
+7.0,8.0,1.0,133,0,18,-1,2.4,3.0,cabeça,indeterminado,-,GR/árbitro ou equipa desconhecida,210,240
+8.03,8.13,0.1,18,-1,4,1,3.2,,cabeça,indeterminado,-,GR/árbitro ou equipa desconhecida,241,244
+8.2,8.87,0.67,4,1,11,1,3.7,1.0,pé,certo,alta,receção observada,246,266
+9.4,9.47,0.07,11,1,8,1,6.3,1.0,pé,certo,alta,receção observada,282,284
+9.47,10.0,0.53,8,1,7,1,1.3,1.0,cabeça,certo,alta,receção observada,284,300
+10.07,10.1,0.03,7,1,8,1,1.3,1.0,pé,certo,alta,receção observada,302,303
+10.23,10.57,0.33,8,1,429,0,6.1,1.0,pé,falhado,alta,receção observada,307,317
+12.9,13.87,0.97,429,0,468,0,5.1,3.0,pé,certo,alta,receção observada,387,416
+14.8,15.67,0.87,468,0,599,0,3.7,0.0,pé,certo,alta,receção observada,444,470
+17.0,17.03,0.03,599,0,645,1,2.9,0.0,pé,falhado,alta,receção observada,510,511
+17.27,17.3,0.03,645,1,599,0,2.5,0.0,cabeça,falhado,alta,receção observada,518,519
+17.93,18.73,0.8,599,0,640,0,7.3,1.0,pé,certo,alta,receção observada,538,562

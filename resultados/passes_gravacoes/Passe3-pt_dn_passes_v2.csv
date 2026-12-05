@@ -1,0 +1,4 @@
+t_passe,t_rececao,voo_s,passador,eq_passador,recetor,eq_recetor,distancia_alt,pressao,tipo,resultado,confianca,regra,frame_passe,frame_rececao
+5.52,5.62,0.1,7,0,19,0,2.2,2.0,cabeça,certo,alta,receção observada,166,169
+5.62,5.72,0.1,19,0,8,-1,2.3,2.0,cabeça,indeterminado,-,GR/árbitro ou equipa desconhecida,169,172
+5.72,6.49,0.77,8,-1,1,1,4.4,,cabeça,indeterminado,-,GR/árbitro ou equipa desconhecida,172,195
